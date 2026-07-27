@@ -303,6 +303,10 @@ would need either mocking the `OpenAI` client or manual verification via
 4. Push the branch
 5. Open a Pull Request
 
+## 📝 License
+
+MIT License — see the [LICENSE](LICENSE) file for details.
+
 ## 📦 Project files
 
 ```

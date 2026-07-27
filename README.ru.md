@@ -295,6 +295,10 @@ uv run --with pytest --with openai pytest tests/ -q
 4. Запушь ветку
 5. Открой Pull Request
 
+## 📝 Лицензия
+
+MIT License — подробности в файле [LICENSE](LICENSE).
+
 ## 📦 Файлы проекта
 
 ```
